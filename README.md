@@ -6,7 +6,7 @@
 
 **JavaScript developer · Open source enthusiast · Building useful things**
 
-*Turning ideas into working web applications, one commit at a time.*
+*Turning ideas into working web applications*
 
 </div>
 
