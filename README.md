@@ -18,6 +18,10 @@ I'm an independent developer who enjoys building practical web applications and 
 
 I work with JavaScript, HTML, CSS, APIs, Cloudflare Workers, and automated tests. I'm especially interested in reliable software, performance, and open source.
 
+### 🌐 Open source
+
+[XERJ Corpus Hub Contributor](https://hub.xerj.org/contributors/Stairrax)
+
 ### 🧰 Tools & technologies
 
 <p>
