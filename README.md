@@ -4,7 +4,7 @@
 
 <br />
 
-**JavaScript developer · Open source enthusiast · Building useful things**
+** Developer · Open source enthusiast · Building useful things**
 
 *Turning ideas into working web applications*
 
